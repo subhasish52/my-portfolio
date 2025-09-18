@@ -3,6 +3,7 @@ import Navigation from './Navigation';
 import Hero from './Hero';
 import About from './About';
 import Education from './Education';
+import Certifications from './Certifications';
 import TechStack from './TechStack';
 import Projects from './Projects';
 import Contact from './Contact';
@@ -60,6 +61,7 @@ const Portfolio = () => {
         <Hero />
         <About />
         <Education />
+        <Certifications />
         <TechStack />
         <Projects />
         <Contact />

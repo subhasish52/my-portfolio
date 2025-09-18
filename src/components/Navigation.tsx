@@ -18,6 +18,7 @@ const Navigation = () => {
     { href: '#home', label: 'Home' },
     { href: '#about', label: 'About' },
     { href: '#education', label: 'Education' },
+    { href: '#certifications', label: 'Certifications' },
     { href: '#tech', label: 'Tech' },
     { href: '#projects', label: 'Projects' },
     { href: '#contact', label: 'Contact' },

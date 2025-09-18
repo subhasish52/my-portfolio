@@ -15,7 +15,7 @@ const Hero = () => {
       <div className="container mx-auto px-4">
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
           {/* Profile Image */}
-          <div className="lg:order-1 order-2">
+          <div className="lg:order-2 order-1">
             <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96">
               <img
                 src={profileImage}
@@ -27,10 +27,10 @@ const Hero = () => {
           </div>
 
           {/* Hero Content */}
-          <div className="lg:order-2 order-1 text-center lg:text-left lg:flex-1">
+          <div className="lg:order-1 order-2 text-center lg:text-left lg:flex-1">
             <div className="space-y-6">
               <div>
-                <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight">
+                <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold leading-tight">
                   <span className="bg-gradient-to-r from-primary to-accent-warm bg-clip-text text-transparent">
                     Subhasish
                   </span>

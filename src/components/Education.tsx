@@ -15,7 +15,7 @@ const Education = () => {
       ]
     },
     {
-      institution: "Kendriya Vidyalaya",
+      institution: "KC Public School",
       degree: "Higher Secondary Education (12th)",
       duration: "2020 - 2022",
       grade: "Percentage: 85.2%",
@@ -27,7 +27,7 @@ const Education = () => {
       ]
     },
     {
-      institution: "Kendriya Vidyalaya",
+      institution: "KC Public School",
       degree: "Secondary Education (10th)",
       duration: "2018 - 2020",
       grade: "Percentage: 87.6%",
