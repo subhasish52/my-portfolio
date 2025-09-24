@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Download, ArrowDown } from 'lucide-react';
-import profileImage from '@/assets/profile.jpg';
+const profileImage = '/subhasish_praharaj_profile_photo.png';
 
 const Hero = () => {
   const scrollToContact = () => {

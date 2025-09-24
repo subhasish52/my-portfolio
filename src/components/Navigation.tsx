@@ -65,7 +65,7 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <button
-            onClick={() => scrollToSection('#home')}
+            onClick={() => window.location.reload()}
             className="text-xl md:text-2xl font-bold text-primary hover:text-accent-gold transition-colors"
           >
             SP
